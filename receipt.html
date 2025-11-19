@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struk Pembayaran | Vinix SkillBoost</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="receipt-page">
+        <div class="receipt-box">
+            <div class="receipt-header">
+                <h1><i class="fas fa-check-circle" style="color: var(--highlight-green); margin-right: 10px;"></i> Pendaftaran & Konfirmasi Diterima</h1>
+                <p>Silakan gunakan halaman ini sebagai bukti konfirmasi pembayaran Anda.</p>
+            </div>
+
+            <div id="receiptDetails">
+                <p style="text-align: center; color: var(--text-secondary);">Memuat data struk...</p>
+            </div>
+            
+            <div class="proof-section">
+                <h3>Bukti Transfer (Untuk Verifikasi)</h3>
+                <div id="proofImageContainer">
+                    <p style="color: var(--text-secondary);">Bukti gambar akan ditampilkan di sini...</p>
+                </div>
+            </div>
+            <div class="receipt-info-box">
+                <p><i class="fas fa-hourglass-half"></i> Konfirmasi sedang diverifikasi. Kami akan menghubungi Anda melalui WhatsApp/Email dalam maksimal 1x24 jam.</p>
+            </div>
+
+            <div class="action-buttons">
+                <button type="button" class="btn btn-print" onclick="window.print()">
+                    <i class="fas fa-print"></i> Cetak/Simpan Bukti
+                </button>
+                <a href="index.html" class="btn btn-home">
+                    <i class="fas fa-home"></i> Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Daftar Kelas Pelatihan Vinix SkillBoost</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Logo Vinix SkillBoost">
+            </a>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#category">Kelas</a>
+                <a href="index.html#testimoni">Testimoni</a>
+                <a href="sertifikat.html">Sertifikat</a>
+                <a href="index.html#category" class="btn-primary">Pesan Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="category-hero">
+        <div class="container">
+            <h1 id="heroCategoryTitle">Kelas Pelatihan</h1>
+            <p id="heroCategoryDescription">Pilih kategori kelas yang sesuai dengan minat dan kebutuhan karir Anda</p>
+        </div>
+    </section>
+
+    <section class="class-list-section">
+        <div class="container">
+            
+            <div id="classListWrapper">
+                <div class="class-grid" id="classListContainer">
+                    <!-- Class cards will be dynamically loaded here -->
+                </div>
+
+                <div id="notFound" style="display:none; text-align:center; padding: 40px;">
+                    <h3 style="color: #e74c3c;">Oops! Kelas Belum Tersedia 🚧</h3>
+                    <p style="font-size: 1.1rem; color: var(--text-secondary); margin-top: 10px;">Mohon maaf, kelas untuk kategori yang Anda pilih saat ini sedang dalam persiapan.</p>
+                    <a href="index.html" class="btn-primary" style="margin-top: 20px;">Kembali ke Beranda</a>
+                </div>
+            </div>
+
+            <div id="classDetailWrapper" style="display:none;">
+                <button onclick="loadCategoryContent()" class="btn-primary" style="margin-bottom: 20px;">
+                    <i class="fas fa-arrow-left"></i> Kembali ke Daftar Kelas
+                </button>
+                <div id="classDetailContainer">
+                    <!-- Class details will be dynamically loaded here -->
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Column 1 -->
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <span class="vinix">VINIX</span><span class="seven">7</span>
+                        <strong class="skill">Skill</strong><strong class="boost">Boost</strong>
+                    </a>
+                    <p style="font-size:0.9rem; margin-top:15px; color:#bdc3c7;">
+                        Platform edukasi profesional bersertifikat untuk mempersiapkan Anda menghadapi tuntutan industri masa depan.
+                    </p>
+                    <p style="font-size:0.9rem; margin-top:10px; color:#bdc3c7;">
+                        <i class="fas fa-envelope" style="margin-right: 5px;"></i> support@vinix.id
+                    </p>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="footer-column">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="index.html#beranda">Beranda</a></li>
+                        <li><a href="index.html#category">Kelas</a></li>
+                        <li><a href="index.html#testimoni">Testimoni</a></li>
+                        <li><a href="sertifikat.html">Sertifikat</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                        <li><a href="https://www.TikTok.com/" target="_blank">Tiktok</a></li>
+                        <li><a href="https://www.Linkedin.com/" target="_blank">Linkedin</a></li>
+                         <li><a href="https://www.Behance.com/" target="_blank">Behance</a></li>
+                    </ul>
+                </div>
+
+                
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2024 VINIX SkillBoost. All rights reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

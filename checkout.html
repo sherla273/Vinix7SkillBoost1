@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Kelas | Vinix SkillBoost</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Logo Vinix SkillBoost">
+            </a>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#category">Kelas</a>
+                <a href="index.html#testimoni">Testimoni</a>
+                <a href="sertifikat.html">Sertifikat</a>
+                <a href="index.html#category" class="btn-primary">Pesan Sekarang</a>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="class-list-section" style="padding: 40px 0;">
+        <div class="container checkout-container">
+            <h2 style="text-align: center; color: var(--text-primary); margin-bottom: 30px;">Formulir Pendaftaran & Konfirmasi Pembayaran</h2>
+            
+            <div class="checkout-grid">
+                
+                <div class="user-form">
+                    
+                    <div class="payment-instruction-box">
+                        <h4><i class="fas fa-wallet"></i> Silakan Lakukan Pembayaran</h4>
+                        <p>Mohon transfer sejumlah total tagihan ke rekening berikut:</p>
+                        <ul>
+                            <li><strong>Bank:</strong> Bank Mandiri</li>
+                            <li><strong>No. Rekening:</strong> 123 456 7890</li>
+                            <li><strong>Atas Nama:</strong> PT Vinix SkillBoost Indonesia</li>
+                        </ul>
+                        <p style="font-weight: 600; margin-top: 15px;">Setelah transfer, silakan isi data dan unggah bukti pembayaran di bawah ini.</p>
+                    </div>
+
+                    <form id="checkoutForm">
+                        <h3>Data Diri Pendaftar</h3>
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap (Sesuai Sertifikat)</label>
+                            <input type="text" id="nama" name="nama" required oninput="updateSummaryUserData()">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Aktif</label>
+                            <input type="email" id="email" name="email" required oninput="updateSummaryUserData()">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon (WhatsApp)</label>
+                            <input type="tel" id="phone" name="phone" required oninput="updateSummaryUserData()">
+                        </div>
+                        
+                        <h3>Konfirmasi Pembayaran</h3>
+                        <div class="form-group">
+                            <label for="proof">Upload Bukti Transfer (JPG/PNG)</label>
+                            <input type="file" id="proof" name="proof" accept="image/png, image/jpeg" required>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn-cancel" onclick="window.history.back()">
+                                <i class="fas fa-arrow-left"></i> Batal
+                            </button>
+                            <button type="submit" class="btn-checkout">
+                                <i class="fas fa-paper-plane"></i> Kirim Konfirmasi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Ringkasan Pesanan</h3>
+                    <div id="summaryContent">
+                        <p style="text-align: center;">Memuat detail kelas...</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Column 1 -->
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <span class="vinix">VINIX</span><span class="seven">7</span>
+                        <strong class="skill">Skill</strong><strong class="boost">Boost</strong>
+                    </a>
+                    <p style="font-size:0.9rem; margin-top:15px; color:#bdc3c7;">
+                        Platform edukasi profesional bersertifikat untuk mempersiapkan Anda menghadapi tuntutan industri masa depan.
+                    </p>
+                    <p style="font-size:0.9rem; margin-top:10px; color:#bdc3c7;">
+                        <i class="fas fa-envelope" style="margin-right: 5px;"></i> support@vinix.id
+                    </p>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="footer-column">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="index.html#beranda">Beranda</a></li>
+                        <li><a href="index.html#category">Kelas</a></li>
+                        <li><a href="index.html#testimoni">Testimoni</a></li>
+                        <li><a href="sertifikat.html">Sertifikat</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                        <li><a href="https://www.TikTok.com/" target="_blank">Tiktok</a></li>
+                        <li><a href="https://www.Linkedin.com/" target="_blank">Linkedin</a></li>
+                         <li><a href="https://www.Behance.com/" target="_blank">Behance</a></li>
+                    </ul>
+                </div>
+
+                
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2024 VINIX SkillBoost. All rights reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

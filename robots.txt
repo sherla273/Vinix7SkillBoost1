@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Block admin pages from search engines
+Disallow: /admin.html
+Disallow: /admin-login.html

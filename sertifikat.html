@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat - Vinix SkillBoost</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Logo Vinix SkillBoost">
+            </a>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#category">Kelas</a>
+                <a href="index.html#testimoni">Testimoni</a>
+                <a href="sertifikat.html">Sertifikat</a>
+                <a href="index.html#category" class="btn-primary">Pesan Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="certificate-section">
+        <div class="container certificate-container">
+            <div class="certificate-search">
+                <h2><i class="fas fa-award"></i> Cari Sertifikat Anda</h2>
+                <p>Masukkan ID Pesanan dari bukti transfer untuk mengakses sertifikat digital Anda</p>
+                
+                <form class="search-form" id="certificateForm">
+                    <div class="form-group">
+                        <label for="orderId"><i class="fas fa-receipt"></i> ID Pesanan</label>
+                        <input type="text" id="orderId" name="orderId" placeholder="Contoh: VNSB-1702456789012-001" required>
+                    </div>
+                    <button type="submit" class="btn-search">
+                        <i class="fas fa-search"></i> Cari Sertifikat
+                    </button>
+                </form>
+
+                <div class="dummy-info">
+                    <h4><i class="fas fa-info-circle"></i> Data Dummy untuk Testing:</h4>
+                    <ul class="dummy-list">
+                        <li><strong>VNSB-1702456789012-001</strong> - Ahmad Rizky (Sertifikat Tersedia)</li>
+                        <li><strong>VNSB-1702456789012-002</strong> - Siti Rahayu (Kelas Selesai)</li>
+                        <li><strong>VNSB-1702456789012-003</strong> - Budi Santoso (Menunggu Verifikasi)</li>
+                        <li><strong>VNSB-1702456789012-004</strong> - Dewi Anggraini (Sertifikat Tersedia)</li>
+                        <li><strong>VNSB-1702456789012-005</strong> - Rizki Pratama (Sertifikat Tersedia)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="certificate-error" id="certificateError">
+                <div class="error-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3>Sertifikat Tidak Ditemukan</h3>
+                <p id="errorMessage">ID Pesanan yang Anda masukkan tidak valid atau sertifikat belum tersedia.</p>
+                <button onclick="hideError()" class="btn-primary" style="margin-top: 15px;">
+                    <i class="fas fa-redo"></i> Coba Lagi
+                </button>
+            </div>
+
+            <div class="certificate-waiting" id="certificateWaiting">
+                <div class="waiting-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="waiting-content">
+                    <h2 style="color: var(--vinix-blue); margin-bottom: 15px;">Sertifikat Sedang Diproses</h2>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 30px;">
+                        Sertifikat Anda sedang dalam proses verifikasi. Silakan tunggu konfirmasi dari tim admin kami.
+                    </p>
+                    
+                    <div class="progress-tracker">
+                        <div class="progress-step">
+                            <div class="step-icon completed">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="step-label">Pendaftaran</div>
+                        </div>
+                        <div class="progress-step">
+                            <div class="step-icon active" id="stepVerification">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                            <div class="step-label active">Verifikasi</div>
+                        </div>
+                        <div class="progress-step">
+                            <div class="step-icon" id="stepCertificate">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="step-label">Sertifikat</div>
+                        </div>
+                    </div>
+                    
+                    <div class="waiting-info">
+                        <h4 style="color: var(--vinix-blue); margin-bottom: 15px;"><i class="fas fa-info-circle"></i> Status Pendaftaran Anda</h4>
+                        <div class="certificate-details" id="waitingDetails">
+                            <!-- Waiting details will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="contact-support">
+                        <h4 style="color: var(--vinix-blue); margin-bottom: 10px;"><i class="fas fa-headset"></i> Butuh Bantuan?</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 10px;">
+                            Jika Anda memiliki pertanyaan tentang status sertifikat, silakan hubungi tim support kami:
+                        </p>
+                        <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 15px;">
+                            <a href="https://wa.me/628123456789" class="btn-primary" style="padding: 10px 20px;">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="mailto:support@vinix.id" class="btn-primary" style="padding: 10px 20px; background: var(--vinix-blue);">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certificate-result" id="certificateResult">
+                <h2 style="text-align: center; color: var(--vinix-blue); margin-bottom: 30px;">
+                    <i class="fas fa-trophy"></i> Selamat! Sertifikat Ditemukan
+                </h2>
+                
+                <div class="certificate-preview">
+                    <i class="fas fa-certificate" style="font-size: 4rem; color: var(--btn-yellow); margin-bottom: 20px;"></i>
+                    <h3 id="certificateTitle">Sertifikat Penyelesaian</h3>
+                    <p style="color: var(--text-secondary);">Sertifikat digital resmi dari Vinix SkillBoost</p>
+                    <div id="certificateStatus" style="margin-top: 10px;"></div>
+                </div>
+                
+                <div class="certificate-details" id="certificateDetails">
+                    <!-- Certificate details will be populated by JavaScript -->
+                </div>
+                
+                <div class="certificate-actions" id="certificateActions">
+                    <!-- Actions will be populated based on status -->
+                </div>
+            </div>
+
+            <div class="certificate-info">
+                <h3><i class="fas fa-info-circle"></i> Informasi Penting</h3>
+                <ul class="info-list">
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span>Sertifikat akan tersedia dalam 1x24 jam setelah menyelesaikan semua requirements kelas</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span>Pastikan ID Pesanan yang dimasukkan sesuai dengan bukti transfer</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span>Sertifikat digital dapat diunduh dalam format PDF berkualitas tinggi</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span>Setiap sertifikat memiliki kode verifikasi unik untuk memastikan keaslian</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <span class="vinix">VINIX</span><span class="seven">7</span>
+                        <strong class="skill">Skill</strong><strong class="boost">Boost</strong>
+                    </a>
+                    <p style="font-size:0.9rem; margin-top:15px; color:#bdc3c7;">
+                        Platform edukasi profesional bersertifikat untuk mempersiapkan Anda menghadapi tuntutan industri masa depan.
+                    </p>
+                    <p style="font-size:0.9rem; margin-top:10px; color:#bdc3c7;">
+                        <i class="fas fa-envelope" style="margin-right: 5px;"></i> support@vinix.id
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="index.html#category">Kelas</a></li>
+                        <li><a href="index.html#testimoni">Testimoni</a></li>
+                        <li><a href="sertifikat.html">Sertifikat</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Tiktok</a></li>
+                        <li><a href="#">Linkedin</a></li>
+                        <li><a href="#">Behance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2024 VINIX SkillBoost. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

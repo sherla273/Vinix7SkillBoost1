@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bukti Pendaftaran | Vinix SkillBoost</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css"> 
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Logo Vinix SkillBoost">
+            </a>
+        </div>
+    </header>
+
+    <section class="class-list-section" style="padding: 40px 0;">
+        <div class="container">
+            <div class="proof-container">
+                <i class="fas fa-file-invoice icon-check"></i>
+                <h2>Pendaftaran Berhasil Dibuat!</h2>
+                
+                <p style="font-size: 1.1rem; color: var(--text-color);">
+                    Berikut adalah bukti pendaftaran sementara Anda. **Klik tombol di bawah** untuk mengirimkan bukti ini ke admin kami via WhatsApp.
+                </p>
+
+                <div class="proof-box">
+                    <h3 style="color: var(--vinix-blue); margin-bottom: 15px;">Ringkasan Pendaftaran (Sementara)</h3>
+                    <p>
+                        <span>ID Pendaftaran:</span>
+                        <strong id="proofOrderId"></strong>
+                    </p>
+                    <p>
+                        <span>Nama Lengkap:</span>
+                        <strong id="proofName"></strong>
+                    </p>
+                    <p>
+                        <span>Kelas yang Dipilih:</span>
+                        <strong id="proofClass"></strong>
+                    </p>
+                    <p>
+                        <span>Total Biaya:</span>
+                        <strong style="color:#e74c3c; font-size: 1.2rem;" id="proofPrice"></strong>
+                    </p>
+                </div>
+                
+                <div id="waLinkContainer">
+                    <a href="#" id="whatsappButton" class="whatsapp-button">
+                        <i class="fab fa-whatsapp"></i> Hubungi Admin & Lanjutkan Pembayaran
+                    </a>
+                    <small style="margin-top: 10px; display: block; color: var(--text-secondary);">Anda akan diarahkan ke WhatsApp dengan pesan yang sudah terisi otomatis.</small>
+                </div>
+
+                <a href="index.html" class="btn-primary" style="margin-top: 30px; padding: 15px 30px; font-size: 1rem; background-color: #6c757d;">
+                    <i class="fas fa-home"></i> Selesai & Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">&copy; 2024 VINIX SkillBoost. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
